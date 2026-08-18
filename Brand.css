@@ -1,0 +1,178 @@
+*{
+    font-family: poppins;
+}
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    background-color: black;
+    gap: 8px;
+    width: 100%;
+}
+#truck{
+    color: white;
+    font-size: 10px;
+}
+.free{
+    color: white;
+    font-size: 10px;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: beige;
+    padding: 2px;
+    width: 100%;
+}
+.logo{
+    font-size: 20px;
+}
+nav{
+    display: flex;
+    gap: 20px;
+    
+}
+.icons{
+    display: flex;
+    gap: 40px;
+    margin-right: 10px;
+}
+nav a{
+    font-size: 13px;
+    font-weight: 500;
+}
+.two{
+    right: 0;
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    padding: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    background-color: black;
+    margin-top: -3px;
+    margin-right: 10px;
+    color: white;
+    font-size: 5px;
+}
+a:hover{
+   border-bottom: solid gray;
+   color: rgb(103, 92, 73);
+}
+#bag{
+    position: relative;
+}
+.container{
+    display: flex;
+    background: radial-gradient(circle, rgb(234, 179, 76), rgb(193, 193, 151));
+    width: 100%;
+    padding: 2px;
+}
+.hero{
+    width: 100%;
+    margin: 0 auto;
+}
+.hero-img{
+    float: right;
+    height: 300px;
+    width: 300px;
+    margin-top: 145px;
+}
+.texts{
+   margin: 20px;
+   margin-top: 80px;
+   padding: 10px;
+  
+}
+.p-hero{
+    color: rgb(227, 209, 107);
+}
+button{
+     padding: 10px;
+     border-radius: 5px;
+     background-color: black;
+     color: white;
+     border: none;
+     font-size: 10px;
+     width: 130px;
+}
+.category{
+    display: flex;
+    justify-content: space-between;
+}
+.model-1{
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+    background-color: rgb(193, 193, 151);
+}
+.model-img{
+    text-align: center;
+    
+}
+.icon-container{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    background-color: rgb(242, 239, 239);
+    padding: 16px;
+}
+icon-p2{
+    font-size: 10px;
+}
+icon-main{
+    border-left: 500px;
+}
+#class-truck{
+    font-size: 28px;
+}
+.best{
+    display: flex;
+    justify-content: space-between;
+}
+.view{
+    padding: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    background-color: white;
+    color: black;
+}
+.sales-main{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.sales{
+    width: 170px;
+    height: 220px;
+    background-color: rgb(222, 215, 207);
+}
+.sales-1{
+    width: 170px;
+    height: 220px;
+    background-color: rgb(190, 170, 146);
+}
+.price{
+    font-size: 13px;
+    font-weight: bold;
+}
+#heart{
+    margin-left: 145px;
+    position: absolute;
+    margin-top: 7px;
+}
+.h1-hero{
+    width: 10px;
+}
+hr{
+    background-color: black;
+}
+.sty{
+    width: 80%;
+    display: flex;
+}
