@@ -25,6 +25,7 @@
     background-color: beige;
     padding: 2px;
     width: 100%;
+    max-width: 100%;
 }
 .logo{
     font-size: 20px;
@@ -72,16 +73,19 @@ a:hover{
     background: radial-gradient(circle, rgb(234, 179, 76), rgb(193, 193, 151));
     width: 100%;
     padding: 2px;
+    max-width: 100%;
 }
 .hero{
     width: 100%;
     margin: 0 auto;
+    max-width: 100%;
 }
 .hero-img{
     float: right;
-    height: 300px;
-    width: 300px;
+    height:300px;
+    width:300px;
     margin-top: 145px;
+    max-width: 100%;
 }
 .texts{
    margin: 20px;
@@ -100,6 +104,7 @@ button{
      border: none;
      font-size: 10px;
      width: 130px;
+     max-width: 100%;
 }
 .category{
     display: flex;
@@ -110,6 +115,7 @@ button{
     width: 90px;
     height: 90px;
     background-color: rgb(193, 193, 151);
+    max-width: 100%;
 }
 .model-img{
     text-align: center;
@@ -151,11 +157,13 @@ icon-main{
     width: 170px;
     height: 220px;
     background-color: rgb(222, 215, 207);
+    max-width: 100%;
 }
 .sales-1{
     width: 170px;
     height: 220px;
     background-color: rgb(190, 170, 146);
+    max-width: 100%;
 }
 .price{
     font-size: 13px;
@@ -175,4 +183,10 @@ hr{
 .sty{
     width: 80%;
     display: flex;
+    max-width: 100%;
+}
+@media (max-width:414px){
+      .img{
+        width: 70px;
+      }
 }
